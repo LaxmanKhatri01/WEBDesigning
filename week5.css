@@ -1,0 +1,24 @@
+div{
+height:400px;
+width:400px;
+background: green; 
+border: 5px blue; 
+border-radius: 20px 40px 50px ;
+box-shadow: 15px 10px 5px 10px blue; 
+}
+
+body{
+
+background-image:url("image.png"),url("image2.png");
+background-repeat: no-repeat;
+background-position: right top, left bottom;
+background: url("image.png")
+}
+
+.imgg{
+height:400px;
+width:400px;
+border-radius: 50%;
+border: 5px blue; 
+box-shadow: 15px 10px 5px 10px blue; 
+}

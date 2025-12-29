@@ -1,0 +1,30 @@
+
+
+.left{
+flex-grow: 4;
+flex-shrink: 1;
+height: 200px;
+width: 200px;
+background-color: purple; display: flex;}
+
+.right{
+flex-grow: 10;
+flex-shrink: 5;
+height: 200px;
+width: 200px;
+background-color: green; display: flex;}
+
+.start{
+flex-grow: 10;
+flex-shrink: 5;
+height: 200px;
+width: 200px;
+background-color: red; display: flex; }
+
+
+3 ta html banau
+euta ma image ni rakhne image ko link
+1st page ma top ma menu  3 ta home page 2 ma image wala file  page 2
+3 ta menu ma 1.home 2.page2 3.page3
+khali block ma text
+left div ma no color 

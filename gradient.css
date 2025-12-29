@@ -1,0 +1,14 @@
+div{
+display:flex;
+justify-content:center;
+align-items:center;
+height:400px;
+width:400px;
+background: green; 
+border: 5px blue; 
+border-radius: 20px 40px 50px ;
+box-shadow: 15px 10px 5px 10px blue; 
+background: radial-gradient(brown,white);
+text-shadow: 2px 2px;
+size: 20px 20px;
+}

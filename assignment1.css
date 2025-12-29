@@ -1,0 +1,62 @@
+header{
+border: 1px solid black;
+padding: 0px;
+margin: 5px;}
+
+
+.homepage{
+border: 1px solid black;
+margin: 5px;
+padding: 10px;
+float: right;}
+.clear{clear:both;}
+
+
+.secondpage{
+border: 1px solid black;
+margin: 5px;
+padding: 10px;
+float: right;}
+
+.image{
+border: 1px solid black;
+margin: 5px;
+padding: 10px;
+float: right;}
+
+nav{
+border: 1px solid black;
+padding: 0px;
+margin: 5px;}
+
+.text{
+border: 1px solid black;
+margin: 6px;
+float:left;
+width: 20%;
+height: 70px;}
+.clear{clear: both;}
+
+.textarea{
+border: 1px solid black;
+margin: 6px;
+float:right;
+width: 48%;
+height: 200px;}
+.clear{clear: both;}
+
+.img{
+border: 1px solid black;
+margin: 6px;
+float: right;
+width: 48%;
+height: 200px;
+clear: both;}
+
+
+footer{
+border: 1px solid black; 
+margin: 5px;
+width: 99.5%; 
+height: 80px;
+float: left;}

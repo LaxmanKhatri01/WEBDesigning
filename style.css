@@ -1,0 +1,41 @@
+/* Main layout reset */
+* {
+    margin: 4px;
+    padding: 10;
+    box-sizing: border-box;
+}
+
+/* Header */
+.top {
+    border: 1px solid black;
+    width: 58%;
+    height: 80px;background:grey;
+    margin: 10px ;
+}
+
+/* Left side content bar */
+.left {
+    border: 1px solid black;
+    width: 20%;
+    height: 250px;background:red;
+    float: left;
+    margin: 10px;
+}
+
+/* Right side content bar */
+.right {
+    border: 1px solid black;
+    width: 36.5%;
+    height: 250px;background:green;
+    float: left;
+    margin: 10px;
+    }
+
+/* Footer */
+.bottom {
+    border: 1px solid black;
+    width: 58%;
+    height: 80px;background:grey;
+    clear: both;
+    margin: 10px ;
+}
